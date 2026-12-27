@@ -5,7 +5,7 @@ description: |
   GitHub Issue として記録する。Issue 種別をユーザーが選択し、種別別の必須セクションを対話で収集して起票する。
   トリガー: "issue を作りたい", "問題を記録したい", "バグを issue にして", "課題を起票", "要望を issue にして"
 user-invocable: true
-argument-hint: "[--repo <owner>/<repo>] [issue-title]"
+argument-hint: "[--repo [HOST/]<owner>/<repo>] [issue-title]"
 allowed-tools: Bash(python3 "${CLAUDE_SKILL_DIR}/scripts/*), Bash(gh issue view *), Write, AskUserQuestion
 ---
 
@@ -16,7 +16,7 @@ allowed-tools: Bash(python3 "${CLAUDE_SKILL_DIR}/scripts/*), Bash(gh issue view 
 ## コマンド構文
 
 ```
-/anvil:create-issue [--repo <owner>/<repo>] [issue-title]
+/anvil:create-issue [--repo [HOST/]<owner>/<repo>] [issue-title]
 ```
 
 | 引数        | 内容                                                                            |

@@ -27,7 +27,7 @@ GitHub 操作ツールキット。コミットメッセージ自動生成、PR �
 ### create-issue
 
 ```
-/anvil:create-issue [--repo <owner>/<repo>] [issue-title]
+/anvil:create-issue [--repo [HOST/]<owner>/<repo>] [issue-title]
 ```
 
 | 引数          | 説明                                                                 |

@@ -27,7 +27,7 @@ GitHub operations toolkit. Auto-generate commit messages, create draft PRs, and 
 ### create-issue
 
 ```
-/anvil:create-issue [--repo <owner>/<repo>] [issue-title]
+/anvil:create-issue [--repo [HOST/]<owner>/<repo>] [issue-title]
 ```
 
 | Argument      | Description                                                               |

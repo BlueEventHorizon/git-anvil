@@ -1,0 +1,39 @@
+{
+  "applied_hash": "51b9cd421dd9d8bc9f7ae5a7c0e2e5a28040a2269958d53cdbdccd308a278bf3",
+  "content_hash": "38e543a39b0000dd605e56ece4afbf3f1098bbdd47ad6a1f464916b7a90d5c45",
+  "doc_link_id": "DLID-55jqxg7r9qr1",
+  "keywords": [
+    "uv",
+    "PEP 723",
+    "pyproject.toml",
+    "uv run --locked",
+    "uv lock",
+    "exclude-newer",
+    "dependencies",
+    "requires-python",
+    "supply chain",
+    "lock file"
+  ],
+  "purpose": "Rules for running Python scripts and managing dependencies with uv, letting uv choose and record version numbers so humans and AI never hand-write them.",
+  "summary": [
+    "Applies only when project instructions mandate uv; distributed scripts require judging the user environment burden",
+    "Dependency declaration location: PEP 723 inline metadata or root pyproject.toml",
+    "Run Python scripts with uv run, not system python3",
+    "Add dependencies with uv add --script --bounds lower, remove with uv remove; never hand-write versions",
+    "Lock with uv lock --script, commit lock file, run with uv run --locked",
+    "Update with uv lock --upgrade and review the lock diff before commit",
+    "Set exclude-newer = \"3 days\" in tool.uv to avoid freshly published versions",
+    "Urgent security fixes use exclude-newer-package exceptions, removed afterwards",
+    "requires-python lower bound follows the latest stable Python"
+  ],
+  "tasks": [
+    "Running a Python script in a plugin",
+    "Adding or removing a script dependency",
+    "Writing PEP 723 inline metadata",
+    "Locking and updating dependencies",
+    "Setting up pyproject.toml for tests",
+    "Choosing requires-python version",
+    "Deciding whether to apply uv to distributed scripts"
+  ],
+  "title": "uv 利用ルール"
+}

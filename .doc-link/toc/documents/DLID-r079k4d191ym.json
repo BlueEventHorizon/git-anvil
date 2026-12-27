@@ -1,0 +1,39 @@
+{
+  "applied_hash": "1498eccd719d22a5fb519d11e0405cb8bc70f4689c7e8b360b343d97fb156c25",
+  "content_hash": "73f3b09e6fbfdf1df290df2b886d2a1b1aa568bed4e92473e820053ac002b050",
+  "doc_link_id": "DLID-r079k4d191ym",
+  "keywords": [
+    "custom Agent",
+    "SKILL",
+    "invocation route",
+    "subagent_type",
+    "fork SKILL",
+    "defense in depth",
+    "allowlist",
+    "ScheduleWakeup",
+    "self-invocation",
+    "plugin authoring"
+  ],
+  "purpose": "Project-independent conventions for building plugins from SKILLs and custom Agents: naming, invocation route selection, defense layers, skill invocation and waiting for Agent completion.",
+  "summary": [
+    "Naming rules for invocation routes and avoiding bare subagent",
+    "subagent_type must be a built-in or defined custom Agent name",
+    "Preference for custom Agents over fork-type SKILLs",
+    "Decision order for choosing an invocation route",
+    "Rules for passing minimal arguments to inherited SKILLs and Agents",
+    "Custom Agent frontmatter, prohibitions and write constraints",
+    "Multi-layer defense table: Agent boundary, role constraints, allowlist, deny",
+    "Invoking other skills via the Skill tool without self-invocation",
+    "Do not wait for Agent completion with ScheduleWakeup"
+  ],
+  "tasks": [
+    "Designing a plugin combining SKILLs and custom Agents",
+    "Writing or reviewing a custom Agent definition",
+    "Choosing an invocation route for a task",
+    "Writing SKILL.md that launches an Agent",
+    "Writing SKILL.md that calls another skill",
+    "Waiting for background Agent completion",
+    "Reviewing plugin authoring conventions"
+  ],
+  "title": "Claude Code 作成ガイド（SKILL / カスタム Agent）"
+}

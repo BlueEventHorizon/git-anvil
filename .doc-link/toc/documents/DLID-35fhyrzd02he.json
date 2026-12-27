@@ -1,0 +1,41 @@
+{
+  "applied_hash": "851613d786f71fee5c22180e4a8b2d002113ad1210976f28d8da6989e928dd37",
+  "content_hash": "a7037b12722536682aa371798acb684c51c7f9a9a88c6cc165fbccd4c2f107e4",
+  "doc_link_id": "DLID-35fhyrzd02he",
+  "keywords": [
+    "plugin implementation",
+    "SKILL.md",
+    "inline script",
+    "temp files",
+    "fallback",
+    "version files",
+    "tests",
+    "standard library",
+    "CLAUDE_SKILL_DIR",
+    "distributed artifacts"
+  ],
+  "purpose": "Plugin-independent rules for implementing plugin scripts (Python/Bash) and SKILL.md: language choice, tests, temp files, references, fallbacks, and version file handling.",
+  "summary": [
+    "Script language choice and standard-library-only dependency policy",
+    "Mandatory tests for distributed Python scripts and naming of test directories",
+    "No inline scripts in SKILL.md; call external scripts",
+    "Placement of scripts and docs per skill or plugin, no cross-skill references",
+    "Temp files written with the Write tool under .temp/plugin/skill with session ID",
+    "Distributed artifacts must not reference development-only documents",
+    "Only SKILLs are the interface to other components",
+    "Delete unused code; no AI-interpreted input in script parsers",
+    "Avoid reflexive fallbacks; report errors explicitly",
+    "Do not edit version files in ordinary work"
+  ],
+  "tasks": [
+    "Implementing plugin Python or Bash scripts",
+    "Writing or editing SKILL.md",
+    "Adding tests for distributed scripts",
+    "Creating temp files in a skill workflow",
+    "Deciding where to place scripts and docs",
+    "Writing references in distributed files",
+    "Adding fallback or error handling",
+    "Handling version bumps and changelogs"
+  ],
+  "title": "プラグイン実装ガイドライン"
+}

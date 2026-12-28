@@ -1,0 +1,37 @@
+{
+  "applied_hash": "975018f4401289e8b37355a257ce4d4133cb5d4f2b925a2c66a03c6a04e1ad80",
+  "content_hash": "44790bab2fd9d8d494f50d875844e12ce728e244059bc0cefb9590ff1c93c155",
+  "doc_link_id": "DLID-n32vb00syfve",
+  "keywords": [
+    "invocation route",
+    "context: fork",
+    "subagent_type",
+    "custom Agent",
+    "inherited SKILL",
+    "Bash subprocess",
+    "AskUserQuestion",
+    "background Agent",
+    "ScheduleWakeup",
+    "source citation"
+  ],
+  "purpose": "Reference of Claude Code facts and vocabulary relied on when building plugins from SKILLs and Agents: invocation routes, context: fork defects, subagent_type values and Agent launch observations.",
+  "summary": [
+    "How to record sources for Claude Code behavior facts",
+    "Five invocation routes with short names and their properties table",
+    "Known context: fork issues with Anthropic responses",
+    "Valid values of subagent_type including built-in Agent names",
+    "Plugin Agents use the plugin:name namespace",
+    "Observation that Agent tool always runs in background in interactive sessions",
+    "Observation that AskUserQuestion is unavailable in background subagents",
+    "ScheduleWakeup is for /loop dynamic mode only"
+  ],
+  "tasks": [
+    "Choosing an invocation route for a SKILL or Agent",
+    "Deciding whether to use fork-type SKILL",
+    "Specifying subagent_type in an Agent call",
+    "Writing a Claude Code fact with a source line",
+    "Designing Agent flows that need user questions",
+    "Reviewing plugin authoring documents"
+  ],
+  "title": "Claude Code リファレンス（SKILL / プラグイン / Agent）"
+}

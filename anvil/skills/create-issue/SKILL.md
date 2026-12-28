@@ -5,7 +5,7 @@ description: |
   GitHub Issue として記録する。Issue 種別をユーザーが選択し、種別別の必須セクションを対話で収集して起票する。
   トリガー: "issue を作りたい", "問題を記録したい", "バグを issue にして", "課題を起票", "要望を issue にして"
 user-invocable: true
-argument-hint: "[--repo <owner>/<repo>] [issue-title]"
+argument-hint: "[--repo [HOST/]<owner>/<repo>] [issue-title]"
 allowed-tools: Bash(python3 "${CLAUDE_SKILL_DIR}/scripts/*), Bash(gh issue view *), Write, AskUserQuestion
 ---
 
@@ -16,7 +16,7 @@ allowed-tools: Bash(python3 "${CLAUDE_SKILL_DIR}/scripts/*), Bash(gh issue view 
 ## コマンド構文
 
 ```
-/anvil:create-issue [--repo <owner>/<repo>] [issue-title]
+/anvil:create-issue [--repo [HOST/]<owner>/<repo>] [issue-title]
 ```
 
 | 引数        | 内容                                                                            |
@@ -104,10 +104,12 @@ Bug Report が選択された場合、以下 8 項目を順に `AskUserQuestion`
 | 2 | 現象（実際の動作）  | 実際に起きたこと。エラーメッセージがあれば原文を含める                                            |
 | 3 | 期待動作            | 本来どう動作すべきだったか                                                                        |
 | 4 | 再現手順            | 既知の初期状態（ログイン状態・データ準備等）を明記した上での、番号付きの操作列                    |
-| 5 | 環境情報            | 少なくとも OS / バージョン / 使用ツールやランタイムのバージョン                                   |
+| 5 | 環境情報            | 対象のバージョン（下記）と、少なくとも OS / 使用ツールやランタイムのバージョン                    |
 | 6 | 重大度              | `業務継続不能 / 機能に支障あり / 軽微` から `AskUserQuestion` で選択させる                        |
 | 7 | 証跡                | 関連するスクリーンショット / ログ / 動画への参照（添付または外部リンク）。存在しない場合は `なし` |
 | 8 | 原因                | 判明している場合のみ記載。不明な場合は `調査中` と明記する                                        |
+
+**対象のバージョン**は、不具合が起きた製品・ライブラリ・プラグイン等の版である。マニフェスト（`package.json`・`plugin.json` 等）の記載や利用者の説明など、確かめられる根拠に基づいて書き、推測で書かない。対象がバージョンを持たないときは記載しない（不在表現でも埋めない）。バージョンはあるが分からないときは `不明` と書く。
 
 ### 2.2 Feature Request の必須セクション
 

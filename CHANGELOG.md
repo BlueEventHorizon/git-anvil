@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.4] - 2026-12-28
+
+### anvil
+
+- **feat**: create-issue の Bug Report で、不具合が起きた対象のバージョンを記載するようにした（対象がバージョンを持たないときは記載しない）
+- **fix**: create-pr が、ベースブランチとの比較に `origin/<base>` を優先して使うようにした（ローカルのベースブランチが古いと、取り込み済みのコミットが PR のタイトル・本文の材料に混ざっていた）（#2）
+- **docs**: create-issue の `--repo` の書式の表記を `[HOST/]<owner>/<repo>` にした
+
+### marketplace
+
+- **chore**: anvil 0.1.4 のリリースに伴い marketplace バージョンをバンプ
+
 ## [0.1.3] - 2026-11-25
 
 ### anvil

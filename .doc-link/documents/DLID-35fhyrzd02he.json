@@ -1,6 +1,6 @@
 {
   "doc_link_id": "DLID-35fhyrzd02he",
-  "indexed_hash": "851613d786f71fee5c22180e4a8b2d002113ad1210976f28d8da6989e928dd37",
+  "indexed_hash": "649f142c719ad08fb4bdf9bff39ea697778cb0d7f6833f4201a655aa9fb510ad",
   "last_check": {
     "result": "success"
   },
@@ -44,12 +44,6 @@
       "section_id": "DLID-z6bcgfwrztj4"
     },
     {
-      "content_hash": "56baa0278992aded1e6d3b596a4de69859084626a5dae9a3000453737728d552",
-      "heading": "スクリプト言語と依存 [IMPORTANT]",
-      "position": 1,
-      "section_id": "DLID-c5bk0wjjp0bm"
-    },
-    {
       "content_hash": "580d93bb75d35aeb80b0f107e7f68f4c06dc916033bf7e642689c782b9a3cf03",
       "heading": "禁止するパターン",
       "position": 11,
@@ -86,6 +80,12 @@
       "section_id": "DLID-fmzrshbaygz4"
     },
     {
+      "content_hash": "b171144e27d3c32cfefb29587d1a55a857e00b3ecaf4e378bc646998367e3429",
+      "heading": "スクリプト言語と依存 [IMPORTANT]",
+      "position": 1,
+      "section_id": "DLID-c5bk0wjjp0bm"
+    },
+    {
       "content_hash": "b9574b2d841ad4825efcdebe33fa7dc181ffbcdd7bcf848b228f41607414cf57",
       "heading": "使わないコードは削除する [IMPORTANT]",
       "position": 8,
@@ -110,7 +110,7 @@
       "section_id": "DLID-wwzecwvhss9v"
     },
     {
-      "content_hash": "ed796ccd2726b15353a48ba1ceb19126eec92b41aeead64c412da7b0a97f6b0a",
+      "content_hash": "fa484fd4d5d65883b7e6ca1a24acf12d57faf9b4cb64dfb97ee2ea1c94d76ee7",
       "heading": "プラグイン実装ガイドライン",
       "position": 0,
       "section_id": "DLID-4px5jv1568w5"

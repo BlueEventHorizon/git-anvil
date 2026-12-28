@@ -2,7 +2,7 @@
 
 git は一時リポジトリを実際に作って確かめる。gh の確認（有無・認証）だけを差し替える。次を固定する。
 
-- ベースブランチの決定（引数 > develop > main > master、ローカルに無ければ origin）
+- ベースブランチの決定（引数 > develop > main > master、比較は origin を優先）
 - 保護ブランチ上での実行の検出
 - コミット 0 件・detached HEAD での失敗
 - コミット一覧（件名と本文）と変更ファイル統計の収集
@@ -98,6 +98,19 @@ class BaseTest(RepoTestCase):
         self.assertEqual(
             (result["base"], result["base_ref"]), ("develop", "origin/develop")
         )
+
+    def test_origin_base_wins_over_stale_local(self):
+        # ローカル develop が origin/develop より古い状況。origin 側へ取り込み済みの
+        # コミットは、PR の材料に含めない。
+        _git(self.root, "branch", "develop")
+        _git(self.root, "checkout", "-q", "-b", "upstream")
+        self._commit("u.txt", "feat: merged upstream")
+        _git(self.root, "update-ref", "refs/remotes/origin/develop", "HEAD")
+        self._feature()
+        result = mod.preflight(None, self.body_file)
+        self.assertEqual(result["base_ref"], "origin/develop")
+        self.assertEqual([c["subject"] for c in result["commits"]], ["feat: add a"])
+        self.assertNotIn("u.txt", result["diffstat"])
 
     def test_unknown_base_argument(self):
         self._feature()

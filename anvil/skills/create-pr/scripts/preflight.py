@@ -13,7 +13,9 @@
 ## ベースブランチの決定
 
 `--base` があればそれ。無ければ `develop` → `main` → `master` の順で、ローカルか `origin` に存在する
-最初のものを採る。ローカルに無く `origin` にだけあるときは `origin/<base>` と比較する。
+最初のものを採る。比較には `origin/<base>` を使い、無いときだけローカルの `<base>` を使う。
+PR はリモートのベースブランチに対して作られるため、ローカルが古いと取り込み済みのコミットが
+材料に混ざるからである。`git fetch` はしないので、`origin/<base>` は最後に取得した時点のものである。
 
 ## 出力
 
@@ -102,11 +104,11 @@ def current_branch() -> str:
 
 
 def _ref_for(name: str) -> str | None:
-    """ブランチ名に対応する比較用の ref を返す。ローカルを優先し、無ければ origin を見る。"""
-    if _ok(["git", "show-ref", "--verify", "--quiet", f"refs/heads/{name}"]):
-        return name
+    """ブランチ名に対応する比較用の ref を返す。origin を優先し、無ければローカルを見る。"""
     if _ok(["git", "show-ref", "--verify", "--quiet", f"refs/remotes/origin/{name}"]):
         return f"origin/{name}"
+    if _ok(["git", "show-ref", "--verify", "--quiet", f"refs/heads/{name}"]):
+        return name
     return None
 
 
